@@ -264,14 +264,14 @@ export const pricing = {
   // Draft plans and prices. Replace with your real ones before publishing.
   plans: [
     { id: "free", name: "Free", price: "$0", per: "forever", desc: "Try it on your own footage.", features: ["Free credits to start", "Rough cuts and captions", "MP4 export"], cta: "Download for Mac" },
-    { id: "pro", name: "Pro", price: "$20", per: "per month", desc: "For people who edit every week.", features: ["Everything in Free", "More credits each month", "Resolve and FCPXML hand-off", "Motion graphics"], cta: "Get Pro", featured: true },
+    { id: "pro", name: "Pro", price: "$20", per: "per month", desc: "For people who edit every week. 7-day free trial.", features: ["Everything in Free", "More credits each month", "Resolve and FCPXML hand-off", "Motion graphics"], cta: "Start free trial", featured: true },
     { id: "team", name: "Team", price: "$50", per: "per seat / month", desc: "For teams that share projects.", features: ["Everything in Pro", "Shared projects", "Priority support"], cta: "Get Team" },
   ],
   /**
    * Paid plans pay on a hosted checkout page (a Stripe Payment Link or similar), so card details never touch this site.
    * Create one link per paid plan in your payment provider's dashboard and put its address here.
    */
-  paymentLinks: { pro: "#todo-payment-pro", team: "#todo-payment-team" },
+  paymentLinks: { pro: "https://whop.com/checkout/plan_RIuXb0q3MKIWX", team: "#todo-payment-team" },
 };
 
 export const closing = {
