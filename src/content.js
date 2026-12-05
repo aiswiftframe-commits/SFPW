@@ -50,11 +50,8 @@ export const brand = {
 };
 
 export const links = {
-  /**
-   * The Mac app's DMG. Placeholder until it's hosted: build it with SHARE=1 ./scripts/package.sh in the app's repo (it needs
-   * an LGPL ffmpeg, so not Homebrew's), upload the AiEditor-<version>.dmg it makes, and put that file's address here.
-   */
-  downloadMac: "https://github.com/HavishVivek/ai-editor-releases/releases/download/v0.1.0/AiEditor-0.1.0.dmg",
+  /** The Mac app's DMG on the SFD repo's GitHub release. Bump the version here when a new release ships. */
+  downloadMac: "https://github.com/aiswiftframe-commits/SFD/releases/download/0.1.0/SwiftFrame-0.1.0.dmg",
   signUp: "#/signup",
   signIn: "#/login",
   pricing: "#/pricing",
